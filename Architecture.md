@@ -12,7 +12,7 @@ data flow that takes place inside the system (shown by the red arrows).
 Data flow
 ===
 
-<img src="https://raw.githubusercontent.com/wiki/antchfx/antch/imgs/antch_architecture_01.png" data-canonical-src="https://raw.githubusercontent.com/wiki/antchfx/antch/imgs/antch_architecture_01.png" width="680" />
+<a href="https://raw.githubusercontent.com/wiki/antchfx/antch/imgs/antch_architecture_01.png"><img src="https://raw.githubusercontent.com/wiki/antchfx/antch/imgs/antch_architecture_01.png" data-canonical-src="https://raw.githubusercontent.com/wiki/antchfx/antch/imgs/antch_architecture_01.png" width="680" /></a>
 
 Components
 ===
