@@ -43,7 +43,7 @@ for _, node := range htmlquery.Find(doc, "//div[@id='site-list-content']/div") {
 and then send Item to`Go'Channel c`.
 
 ```go
-c <- item
+c <- v
 ```
 
 
