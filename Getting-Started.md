@@ -124,4 +124,4 @@ Enjoy it.
 
 ### Source Code
 
-[https://github.com/antchfx/antch/tree/master/examples/get_started](https://github.com/antchfx/antch/tree/master/examples/get_started)
+[https://github.com/antchfx/antch-getstarted](https://github.com/antchfx/antch-getstarted)
