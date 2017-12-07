@@ -47,7 +47,7 @@ Next is to register your middleware to crawler via `UseMiddleware()`.
 ```go
 useragentMiddleware := func() antch.Middleware {
     return func(next antch.HttpMessageHandler) antch.HttpMessageHandler {
-        return &UserAgent{}
+        return &UserAgent{next}
     }
 }
 crawler := antch.NewCrawler()
