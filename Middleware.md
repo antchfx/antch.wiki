@@ -13,6 +13,10 @@ Built-in Middleware List
 * [Robotstxt](https://github.com/antchfx/antch/blob/master/robotstxt.go)
 * [Compression](https://github.com/antchfx/antch/blob/master/compression.go)
 
+Contribution Middleware
+====
+* [RFPDupeFilter](https://github.com/antchfx/antch/blob/master/contrib/dupefilter/rfp.go) - For filter duplicate Requests.
+
 Customize Middleware
 ====
 
