@@ -1,10 +1,10 @@
-## Install
+## 1. Install
 
 ```go
 go get github.com/antchfx/antch
 ```
 
-## Defining our Item
+## 2. Defining our Item
 
 ```go
 type item struct {
@@ -15,7 +15,7 @@ type item struct {
 ```
 
 
-## Our first Spider
+## 3. Our first Spider
 
 
 Create a struct called `dmozSpider` that implement `Handler` interface. 
@@ -39,7 +39,7 @@ for _, node := range htmlquery.Find(doc, "//div[@id='site-list-content']/div") {
 }
 ```
 
-[htmlquery](https://github.com/antchfx/xquery) package, that supports [XPath](https://en.wikipedia.org/wiki/XPath) expression extracting data, 
+[htmlquery](https://github.com/antchfx/htmlquery) package, that supports [XPath](https://en.wikipedia.org/wiki/XPath) expression extracting data, 
 and then send Item to`Go'Channel c`.
 
 ```go
@@ -47,7 +47,7 @@ c <- v
 ```
 
 
-## Our first Pipeline
+## 4. Our first Pipeline
 
 Create new Pipeline called `jsonOutputPipeline`, implements `PipelineHandler` interface. 
 
@@ -65,7 +65,7 @@ func (p *jsonOutputPipeline) ServePipeline(v Item) {
 }
 ```
 
-## Crawler
+## 5. Crawler
 
 Create a new web crawler instance.
 
@@ -88,7 +88,7 @@ crawler.UseMiddleware(CustomMiddleware())
 ```
 
 
-## Register Spider and Pipeline
+## 6. Register Spider and Pipeline
 
 Register `dmozSpider` to the web crawler instance.
 
@@ -104,7 +104,7 @@ Register `jsonOutputPipeline` to the web crawler instance.
 crawler.UsePipeline(newTrimSpacePipeline(), newJsonOutputPipeline())
 ```
 
-## Running
+## 7. Running
 
 ```go
 startURLs := []string{
